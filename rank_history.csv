@@ -8,3 +8,6 @@ checked_at,keyword,domain,location,device,position,previous_position,position_ch
 2026-12-25T09:25:34+00:00,online graphic design tool,canva.com,us,desktop,1,,,found_in_returned_results,https://www.canva.com/,Canva: Visual Suite for Everyone
 2026-12-25T09:25:54+00:00,free logo maker,canva.com,us,desktop,1,1,0,found_in_returned_results,https://www.canva.com/create/logos/,Logo Maker | Create Free Logos in Minutes | Canva
 2026-12-25T09:26:01+00:00,social media design tool,canva.com,us,desktop,1,,,found_in_returned_results,https://www.canva.com/social-media/,Design Amazing Social Media Graphics and Content with ...
+2026-12-26T08:57:43+00:00,online graphic design tool,canva.com,us,desktop,,1,,not_found_in_returned_results,,
+2026-12-26T08:57:52+00:00,free logo maker,canva.com,us,desktop,1,1,0,found_in_returned_results,https://www.canva.com/create/logos/,Logo Maker | Create Free Logos in Minutes | Canva
+2026-12-26T08:58:05+00:00,social media design tool,canva.com,us,desktop,,1,,not_found_in_returned_results,,
