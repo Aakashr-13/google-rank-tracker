@@ -11,3 +11,6 @@ checked_at,keyword,domain,location,device,position,previous_position,position_ch
 2026-12-26T08:57:43+00:00,online graphic design tool,canva.com,us,desktop,,1,,not_found_in_returned_results,,
 2026-12-26T08:57:52+00:00,free logo maker,canva.com,us,desktop,1,1,0,found_in_returned_results,https://www.canva.com/create/logos/,Logo Maker | Create Free Logos in Minutes | Canva
 2026-12-26T08:58:05+00:00,social media design tool,canva.com,us,desktop,,1,,not_found_in_returned_results,,
+2026-12-27T09:19:21+00:00,online graphic design tool,canva.com,us,desktop,1,,,found_in_returned_results,https://www.canva.com/,Canva: Visual Suite for Everyone
+2026-12-27T09:19:25+00:00,free logo maker,canva.com,us,desktop,2,1,-1,found_in_returned_results,https://www.canva.com/create/logos/,Logo Maker | Create Free Logos in Minutes
+2026-12-27T09:19:36+00:00,social media design tool,canva.com,us,desktop,2,,,found_in_returned_results,https://www.canva.com/sem/social-media-content-creation/,Social media content creator tools | Canva
